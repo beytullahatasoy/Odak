@@ -1,86 +1,97 @@
 # Odak 🎯
 
-Odak, kullanıcıların odaklanma sürelerini takip etmelerine, günlük hedefler belirlemelerine ve verimliliklerini artırmalarına yardımcı olmak için tasarlanmış, modern ve kullanıcı dostu bir mobil uygulamadır. React Native ve Expo kullanılarak geliştirilmiştir.
+Odak (Focus) is a modern, user-friendly mobile application designed to help users track their focus sessions, set daily goals, and boost their productivity. It is built using React Native and Expo.
 
-## 🚀 Özellikler
+## 📱 Screenshots
 
-- **Zamanlayıcı ve Odak Seansları:** Çalışma sürelerinizi (odak seanslarınızı) başlatın, durdurun ve takip edin. Her seansa özel başlıklar ekleyebilirsiniz.
-- **Günlük Hedefler:** Günlük odaklanma hedefi belirleyin (örneğin, 180 dakika) ve gün içindeki ilerlemenizi anlık olarak görün.
-- **Seri (Streak) Takibi:** Her gün düzenli çalışarak serinizi artırın. Mevcut serinizi ve en uzun serinizi takip ederek motivasyonunuzu yüksek tutun.
-- **Detaylı İstatistikler:** Günlük ve haftalık bazda çalışma saatlerinizi grafikler üzerinden detaylı olarak analiz edin.
-- **Yerel Veri Depolama:** Tüm verileriniz cihazınızda güvenli bir şekilde saklanır (AsyncStorage).
-- **Arka Plan Bildirimleri:** Seanslarınız ve hedefleriniz hakkında bilgilendirmeler alın.
-- **Modern Arayüz:** Akıcı animasyonlar, gradient renkler ve şık ikonlarla zenginleştirilmiş kullanıcı deneyimi.
+<div align="center">
+  <img src="app%20photo/1.png" width="30%" alt="Screenshot 1" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="app%20photo/2.png" width="30%" alt="Screenshot 2" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="app%20photo/3.png" width="30%" alt="Screenshot 3" />
+</div>
 
-## 🛠 Teknolojiler ve Kütüphaneler
+## 🚀 Features
 
-Bu proje geliştirilirken aşağıdaki modern teknolojiler ve kütüphaneler kullanılmıştır:
+- **Timer & Focus Sessions:** Start, stop, and track your focus sessions. You can add custom titles for each session.
+- **Daily Goals:** Set a daily focus goal (e.g., 180 minutes) and see your progress in real-time.
+- **Streak Tracking:** Build your streak by studying consistently every day. Keep your motivation high by tracking your current and longest streaks.
+- **Detailed Statistics:** Analyze your study hours in detail through charts on a daily and weekly basis.
+- **Local Storage:** All your data is securely stored on your device using AsyncStorage.
+- **Background Notifications:** Get notified about your sessions and goals.
+- **Modern UI:** Enhanced user experience with smooth animations, gradient colors, and sleek icons.
+
+## 🛠 Tech Stack
+
+The following modern technologies and libraries were used to build this project:
 
 - **Framework:** React Native, Expo, Expo Router
-- **Durum Yönetimi (State Management):** Zustand
-- **Veri Depolama (Storage):** `@react-native-async-storage/async-storage`
-- **Grafikler ve Veri Görselleştirme:** `react-native-gifted-charts`
-- **Bildirimler:** `@notifee/react-native`
-- **Animasyonlar:** `react-native-reanimated`
-- **Tasarım & UI:** `react-native-linear-gradient`, `@expo/vector-icons`
-- **Dil:** TypeScript
+- **State Management:** Zustand
+- **Storage:** `@react-native-async-storage/async-storage`
+- **Charts & Data Visualization:** `react-native-gifted-charts`
+- **Notifications:** `@notifee/react-native`
+- **Animations:** `react-native-reanimated`
+- **Design & UI:** `react-native-linear-gradient`, `@expo/vector-icons`
+- **Language:** TypeScript
 
-## 📂 Proje Yapısı
+## 📂 Project Structure
 
 ```text
 Odak/
-├── app/                  # Expo Router sayfaları (Uygulama ekranları)
-│   ├── (tabs)/           # Alt sekme (tab) yönlendirmeleri (Ana Sayfa, Günlük, Haftalık)
-│   └── _layout.tsx       # Ana yönlendirme şablonu
-├── assets/               # Resimler, fontlar ve ikonlar
-├── components/           # Yeniden kullanılabilir arayüz bileşenleri (Örn. Zamanlayıcı, Grafik)
-├── constants/            # Sabit değerler (Renk paletleri, temalar, ayarlar)
-├── hooks/                # Özel React Hook'ları
-├── store/                # Zustand durum yönetim dosyaları (sessionStore, settingsStore)
-├── utils/                # Yardımcı fonksiyonlar ve AsyncStorage işlemleri
-├── app.json              # Expo yapılandırma dosyası
-└── package.json          # Proje bağımlılıkları ve betikler (scripts)
+├── app/                  # Expo Router pages (App screens)
+│   ├── (tabs)/           # Tab navigators (Home, Daily, Weekly)
+│   └── _layout.tsx       # Main layout template
+├── app photo/            # Application screenshots
+├── assets/               # Images, fonts, and icons
+├── components/           # Reusable UI components (e.g., Timer, Charts)
+├── constants/            # Constants (Color palettes, themes, settings)
+├── hooks/                # Custom React Hooks
+├── store/                # Zustand state management (sessionStore, settingsStore)
+├── utils/                # Helper functions and AsyncStorage operations
+├── app.json              # Expo configuration file
+└── package.json          # Project dependencies and scripts
 ```
 
-## ⚙️ Kurulum ve Çalıştırma
+## ⚙️ Installation & Running Locally
 
-Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyin:
+Follow these steps to run the project on your local machine:
 
-### Gereksinimler
+### Prerequisites
 
-- Node.js (Güncel sürüm)
-- npm, yarn veya pnpm
+- Node.js (Latest LTS version recommended)
+- npm, yarn, or pnpm
 - Expo CLI
-- iOS için Xcode (Mac kullanıcıları için) veya Android Studio (Android emülatörü için) ya da fiziksel cihazda test için "Expo Go" uygulaması.
+- Xcode for iOS (Mac users), Android Studio for Android emulator, or the "Expo Go" app for physical device testing.
 
-### Adımlar
+### Steps
 
-1. **Projeyi klonlayın veya indirin:**
+1. **Clone or download the repository:**
    ```bash
    git clone <repo-url>
    cd Odak
    ```
 
-2. **Bağımlılıkları yükleyin:**
+2. **Install dependencies:**
    ```bash
    npm install
-   # veya
+   # or
    yarn install
    ```
 
-3. **Uygulamayı başlatın:**
+3. **Start the application:**
    ```bash
    npx expo start
    ```
 
-4. **Çalıştırma:**
-   - Terminalde beliren QR kodu telefonunuzdaki **Expo Go** uygulaması ile okutarak uygulamayı cihazınızda test edebilirsiniz.
-   - iOS emülatörü için `i` tuşuna, Android emülatörü için `a` tuşuna basın.
+4. **Running:**
+   - Scan the QR code that appears in the terminal with the **Expo Go** app on your phone to test the app on your device.
+   - Press `i` for the iOS emulator, or `a` for the Android emulator in the terminal.
 
-## 🤝 Katkıda Bulunma
+## 🤝 Contributing
 
-Eğer projeye katkıda bulunmak isterseniz, lütfen bir _Pull Request_ açmadan önce yapacağınız değişikliklerle ilgili bir _Issue_ oluşturarak tartışın. 
+If you want to contribute to the project, please open an _Issue_ to discuss the changes you want to make before submitting a _Pull Request_.
 
-## 📝 Lisans
+## 📝 License
 
-Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır. Daha fazla bilgi için lisans dosyasına göz atın.
+This project is licensed under the [MIT License](LICENSE). See the license file for more information.
