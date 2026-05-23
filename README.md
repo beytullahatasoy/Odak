@@ -5,11 +5,11 @@ Odak (Focus) is a modern, user-friendly mobile application designed to help user
 ## 📱 Screenshots
 
 <div align="center">
-  <img src="app%20photo/1.png" width="30%" alt="Screenshot 1" />
+  <img src="app_photo/1.jpeg" width="30%" valign="top" alt="Screenshot 1" />
   &nbsp;&nbsp;&nbsp;
-  <img src="app%20photo/2.png" width="30%" alt="Screenshot 2" />
+  <img src="app_photo/2.jpeg" width="30%" valign="top" alt="Screenshot 2" />
   &nbsp;&nbsp;&nbsp;
-  <img src="app%20photo/3.png" width="30%" alt="Screenshot 3" />
+  <img src="app_photo/3.jpeg" width="30%" valign="top" alt="Screenshot 3" />
 </div>
 
 ## 🚀 Features
@@ -67,12 +67,14 @@ Follow these steps to run the project on your local machine:
 ### Steps
 
 1. **Clone or download the repository:**
+
    ```bash
    git clone <repo-url>
    cd Odak
    ```
 
 2. **Install dependencies:**
+
    ```bash
    npm install
    # or
@@ -80,6 +82,7 @@ Follow these steps to run the project on your local machine:
    ```
 
 3. **Start the application:**
+
    ```bash
    npx expo start
    ```
